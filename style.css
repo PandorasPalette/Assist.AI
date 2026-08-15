@@ -9,7 +9,11 @@
 }
 
 #header-logo {
-    width: 80px !important;
-    min-width: 80px !important;
-    max-width: 80px !important;
+  width: 80px !important;
+  min-width: 80px !important;
+  max-width: 80px !important;
+}
+
+#header-logo [data-testid="download-link"] {
+  display: none !important;
 }
