@@ -14,6 +14,8 @@
   max-width: 80px !important;
 }
 
-#header-logo [data-testid="download-link"] {
+#header-logo [data-testid="download-link"], 
+#header-logo button[aria-label="Fullscreen"], 
+#header-logo button[aria-label="Share"] {
   display: none !important;
 }
